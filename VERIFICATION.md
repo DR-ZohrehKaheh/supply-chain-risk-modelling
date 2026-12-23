@@ -2,13 +2,13 @@
 
 **Project supervisor: Dr. Zohreh Kaheh.**
 
-The complete documented pipeline completed: raw-table preparation, training-package audits, the self-hazard baseline search and seeded training, all 30 hypergraph fits, all 30 comparison-model fits, both checkpoint freezes and both held-out evaluation stages. The supplied seeds, search configurations, epoch limits and early stopping were retained. All 131 checks across the eight generated audit reports passed.
+The recorded run covered raw-table preparation, training-package audits, the self-hazard baseline search and seeded training, all 30 hypergraph fits, all 30 comparison-model fits, both checkpoint freezes and both held-out evaluation stages. The supplied seeds, search configurations, epoch limits and early stopping were retained. All 131 checks across the eight generated audit reports passed.
 
 An independent check confirmed finite, bounded prediction probabilities and recomputed average precision and ROC-AUC from both final prediction tables, matching the generated comparison tables. The released Python sources have the same parsed executable structure as the executed files; the locked protocol JSON is byte-identical. The required residual-hazard helper is included as an imported dependency; its standalone training entry point is outside the verified path.
 
 Supply-chain execution used Python 3.12.14 and PyTorch 2.14.1+cpu with one CPU thread. No training outputs, fitted checkpoints or research metrics are distributed.
 
-The published verification scope covers the documented execution path and supplied inputs. Independent certification of research findings and validation across other inputs are outside that scope.
+These checks cover the inputs and configuration documented here. The results apply to this run only.
 
 ## Private execution receipts
 
@@ -26,4 +26,4 @@ The logs remain private because they contain research outputs. Hashes identify t
 
 ## Version and archive
 
-The execution record above applies to the documented software and inputs. The archived DOI version, source commit and checksums are recorded in [ZENODO_DEPOSIT.md](ZENODO_DEPOSIT.md). Later editorial updates do not rerun or extend the scientific validation.
+[Zenodo archive details](ZENODO_DEPOSIT.md) identify the source commit, version DOI and checksums for the archived release.

@@ -1,22 +1,12 @@
 # Temporal and Graph Models for Supply-Chain Anomaly Ranking
 
-[Run and inputs](#environment-and-inputs) · [Published scope](#scope-of-the-published-version) · [Citation](#citation) · [Contributions](ATTRIBUTION.md) · [Reuse status](LICENSE_STATUS.md)
+Which products should an analyst inspect first? This Python and PyTorch workflow ranks products using a label constructed from historical SupplyGraph records. It compares models using a product’s own history with models that also use links between products or groups of products.
 
-A Python and PyTorch workflow for ranking product-level operational anomalies from time-series and relational data. The project compares temporal, graph and hypergraph models through a documented training, checkpoint-freezing and chronological evaluation process.
+The workflow selects checkpoints on validation data, freezes them and evaluates them on a later period. Earlier project work also used that period, so the results support exploratory comparisons. The labels describe anomalies in the source tables. They do not establish that a real supply disruption occurred.
 
-**Availability:** Public source code for technical review and citation. See [publication and reuse terms](LICENSE_STATUS.md).
+Dr Zohreh Kaheh designed and supervised the project, taught the methods and contributed to subsequent development. Yuyang Zhang wrote the initial implementation as an undergraduate researcher. [Contributor details](ATTRIBUTION.md)
 
-**Project design, supervision and subsequent development: Dr. Zohreh Kaheh.**  
-**Initial implementation (undergraduate collaborator): Yuyang Zhang.**
-
-The project builds on Dr Kaheh’s earlier research and supervised student collaboration. See [ATTRIBUTION.md](ATTRIBUTION.md) for the contribution details.
-
-## Technical focus
-
-- Preparation of temporal samples and relational model inputs.
-- Comparison of recurrent, multilayer perceptron, graph and hypergraph models.
-- Seeded training, validation-based model selection and checkpoint integrity checks.
-- Chronological evaluation and block-bootstrap comparisons.
+[Run the workflow](#environment-and-inputs) · [Verification](VERIFICATION.md) · [Software DOI](https://doi.org/10.5281/zenodo.23312621) · [Reuse terms](LICENSE_STATUS.md)
 
 ## Environment and inputs
 
@@ -27,7 +17,7 @@ python -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl
 python -m pip install -r requirements.txt
 ```
 
-Provide the [SupplyGraph](https://github.com/ciol-researchlab/SupplyGraph) source tables separately as `SupplyGraph-main/Raw Dataset/...` beside the scripts. The tested input snapshot is identified by upstream commit `0e6d010e256ee08e34ab6bef5a111ef1c758b32d`. Data are not distributed in this code-only release; preserve the upstream data terms when obtaining them.
+Provide the [SupplyGraph](https://github.com/ciol-researchlab/SupplyGraph) source tables separately as `SupplyGraph-main/Raw Dataset/` beside the scripts. The tested input snapshot is identified by upstream commit `0e6d010e256ee08e34ab6bef5a111ef1c758b32d`. Data are not distributed in this code-only release; preserve the upstream data terms when obtaining them.
 
 Run from this directory, in order:
 
@@ -52,27 +42,20 @@ Generated folders, predictions and checkpoints must not be committed. Keep `00_r
 
 ## Scope of the published version
 
-The prediction target is a constructed operational-anomaly label. Results should be interpreted as exploratory anomaly-ranking comparisons. The held-out split had been used in earlier project work, so these runs do not constitute a new, untouched confirmatory evaluation. Validation of operational disruption detection, calibrated risk probabilities and causal effects is outside the scope of this published version. No model scores, research figures, paper text or previous fitted objects are included in this repository.
-
-## Verification and contributions
-
-See [VERIFICATION.md](VERIFICATION.md) for the tested execution scope and [ATTRIBUTION.md](ATTRIBUTION.md) for supervision and student contributions. This repository contains code and technical documentation only.
-
-## Citation
-
-Please cite the archived software and credit both contributors:
-
-Kaheh, Z., & Zhang, Y. (2026). *Temporal and Graph Models for Supply-Chain Anomaly Ranking* (Version snapshot-c78a6a5) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23312621
-
-Download [CITATION.cff](CITATION.cff) or [BibTeX](CITATION.bib). The [archived version](https://zenodo.org/records/23312621) is `snapshot-c78a6a5`, from source commit [`c78a6a5`](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/tree/c78a6a50e8a969c746d52740c821486357f18eab). Cite the version or commit you used; later GitHub documentation may differ from the fixed archive. See [ZENODO_DEPOSIT.md](ZENODO_DEPOSIT.md) for the deposit record and checksums.
-
-For reuse permissions, see [LICENSE_STATUS.md](LICENSE_STATUS.md).
-
-## Questions and corrections
-
-For technical questions or documentation corrections, [open an issue](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/issues) with the version or commit, environment, command and a minimal error report. Do not include private datasets, credentials or unpublished results. Discuss the scope and permissions of proposed code contributions with the maintainer first; [CONTRIBUTOR_RIGHTS.md](CONTRIBUTOR_RIGHTS.md) describes the required record.
+The [verification record](VERIFICATION.md) describes the full training and evaluation run, including checks on average precision and ROC-AUC. The public repository contains the code and locked protocol. Raw data, fitted checkpoints and prediction tables must be obtained or generated separately. The study does not estimate causal effects or validate operational disruption probabilities.
 
 ## Continuous checks
 
-[GitHub Actions](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/actions/workflows/checks.yml) runs the existing dataset-independent checks on Python 3.12 and Ubuntu. This covers utility tests or synthetic native/model checks, not the complete data-dependent research pipeline or scientific conclusions. The workflow does not publish generated research outputs.
+[GitHub Actions](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/actions/workflows/checks.yml) compiles the Python sources and runs the synthetic hypergraph self-test on the CPU. The test compares node–hyperedge–node propagation with its matrix form and checks that a product’s own features do not enter its relational context. The training and evaluation stages require the SupplyGraph tables.
 
+## Citation
+
+Kaheh, Z., & Zhang, Y. (2026). *Temporal and Graph Models for Supply-Chain Anomaly Ranking* (Version snapshot-c78a6a5) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23312621
+
+[GitHub citation](CITATION.cff) · [BibTeX](CITATION.bib) · [Archived source commit](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/tree/c78a6a50e8a969c746d52740c821486357f18eab) · [Archive checksums](ZENODO_DEPOSIT.md)
+
+Include the commit identifier when citing a later revision. See [reuse terms](LICENSE_STATUS.md) and [contribution requirements](CONTRIBUTOR_RIGHTS.md).
+
+## Questions and corrections
+
+[Report an issue](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/issues) with the version, environment, command and a minimal example. Omit private data, credentials and unpublished results.

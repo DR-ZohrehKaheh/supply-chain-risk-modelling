@@ -2,7 +2,7 @@
 
 **Dr Zohreh Kaheh — project design, supervision and subsequent development.** Developed the project from her earlier research, taught the methods and implementation, supervised the initial work, and contributed further software development.
 
-**Yuyang Zhang — initial implementation.** Developed the initial implementation as an undergraduate collaborator under Dr Kaheh’s supervision.
+**Yuyang Zhang — initial implementation.** Wrote the first version of the anomaly ranking workflow as an undergraduate researcher under Dr Kaheh’s supervision.
 
 For the archived software citation and author order, see [CITATION.cff](CITATION.cff). Methods and execution checks are documented in [VERIFICATION.md](VERIFICATION.md).
 

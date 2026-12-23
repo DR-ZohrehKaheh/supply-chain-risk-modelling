@@ -1,8 +1,8 @@
 # Project supervisor: Dr. Zohreh Kaheh.
 # Undergraduate project collaborator: Yuyang Zhang.
-# Initial student coding was developed with supervisory teaching and improvement guidance.
+# See ATTRIBUTION.md for implementation, supervision and subsequent development credits.
 # -*- coding: utf-8 -*-
-"""Technical implementation for the supply-chain code portfolio."""
+"""Train hypergraph baselines and check node propagation on synthetic inputs."""
 
 from pathlib import Path
 import argparse
