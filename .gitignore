@@ -1,8 +1,12 @@
 # Project supervisor: Dr. Zohreh Kaheh.
+
+# Local Python environment and caches
 __pycache__/
 *.pyc
 .venv/
 .env
+
+# Input data and generated outputs
 data/
 results/
 outputs/
@@ -22,6 +26,8 @@ SupplyGraph-main/
 *.pth
 *.joblib
 *.pkl
+
+# Reports, figures and archives
 *.pdf
 *.png
 *.jpg
@@ -30,6 +36,8 @@ SupplyGraph-main/
 *.tex
 *.zip
 *.log
+
+# Compiled libraries, objects and test binaries
 *.so
 *.dll
 *.o

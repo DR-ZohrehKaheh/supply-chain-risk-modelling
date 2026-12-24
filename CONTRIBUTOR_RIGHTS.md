@@ -1,6 +1,6 @@
 # Contributor credit and permissions
 
-Current contributors and their roles are documented in [ATTRIBUTION.md](ATTRIBUTION.md). Citation details are provided in [CITATION.cff](CITATION.cff).
+Current contributors and their roles are documented in [ATTRIBUTION.md](ATTRIBUTION.md). Citations for the archived version are available in [CFF](CITATION.cff) and [BibTeX](CITATION.bib) formats.
 
 The project is available for public viewing and scholarly citation without a general software reuse licence. See [LICENSE_STATUS.md](LICENSE_STATUS.md) for the current terms.
 

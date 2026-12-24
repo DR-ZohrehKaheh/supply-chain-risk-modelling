@@ -14,6 +14,6 @@ Dependencies and separately obtained data retain their own terms. Input requirem
 
 ## Archived version
 
-The archived release retains the rights statement published with that version. See [ZENODO_DEPOSIT.md](ZENODO_DEPOSIT.md) for its DOI, source snapshot and checksums. These current documentation updates do not change the archived files or extend their reuse permissions.
+The [archived rights notice](ZENODO_DEPOSIT.md#archived-rights-notice) records the terms published with that version. See [ZENODO_DEPOSIT.md](ZENODO_DEPOSIT.md) for its DOI, source snapshot and checksums. These current documentation updates do not change the archived files or extend their reuse permissions.
 
 For permission enquiries, contact the maintainer through the [GitHub profile](https://github.com/DR-ZohrehKaheh). Any permission must identify its scope and the relevant material.
