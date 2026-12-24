@@ -24,6 +24,6 @@ Description:
 
 > This deposit makes the identified software snapshot available for citation and archival reference. No general permission to modify, redistribute, sublicense or commercially reuse the deposited material is granted. Obtain any necessary permission from the relevant rights holders. Applicable statutory exceptions, independently valid permissions and third-party licences are unaffected. Credit and citation do not replace permission. No transfer of copyright is asserted.
 
-Rights reference: https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/blob/c78a6a50e8a969c746d52740c821486357f18eab/LICENSE_STATUS.md
+For current reuse terms, see [LICENSE_STATUS.md](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/blob/main/LICENSE_STATUS.md).
 
 This is a statement of the existing rights status, not a new software licence. Zenodo's public metadata reuse policy is separate from rights in the deposited files.
