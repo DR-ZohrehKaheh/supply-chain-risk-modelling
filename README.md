@@ -46,7 +46,7 @@ The [verification record](VERIFICATION.md) describes the full training and evalu
 
 ## Continuous checks
 
-[GitHub Actions](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/actions/workflows/checks.yml) compiles the Python sources and runs the synthetic hypergraph self-test on the CPU. The test compares node–hyperedge–node propagation with its matrix form and checks that a product’s own features do not enter its relational context. The training and evaluation stages require the SupplyGraph tables.
+The [GitHub Actions workflow](.github/workflows/checks.yml) compiles the Python sources and runs the synthetic hypergraph self-test on the CPU. The test compares node–hyperedge–node propagation with its matrix form and checks that a product’s own features do not enter its relational context. The training and evaluation stages require the SupplyGraph tables.
 
 ## Citation
 
