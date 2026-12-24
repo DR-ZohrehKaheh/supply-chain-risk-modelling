@@ -2,7 +2,7 @@
 
 Kaheh, Z., & Zhang, Y. (2026). *Temporal and Graph Models for Supply-Chain Anomaly Ranking* (Version snapshot-c78a6a5) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23312621
 
-[Zenodo record](https://zenodo.org/records/23312621) · [Source at publication](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/tree/c78a6a50e8a969c746d52740c821486357f18eab) · [All versions](https://doi.org/10.5281/zenodo.23312619)
+[Zenodo record](https://zenodo.org/records/23312621) · [All versions](https://doi.org/10.5281/zenodo.23312619)
 
 Zenodo published this snapshot on 12 October 2026. The version DOI above identifies the files at commit `c78a6a50e8a969c746d52740c821486357f18eab`. The [CFF](CITATION.cff) and [BibTeX](CITATION.bib) files on the default branch include the DOI registered after deposit.
 
