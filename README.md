@@ -12,7 +12,16 @@ Dr Zohreh Kaheh designed and supervised the project, taught the methods and cont
 
 ![Temporal, graph and hypergraph inputs with a shared evaluation sequence](examples/ranking-design.svg)
 
-Imagine that a team can inspect three products. In this **illustrative example**, products B, D and F carry a constructed anomaly label. The queues below are hand-worked examples to explain precision at a fixed review capacity.
+Imagine that a team can inspect three products. In this **illustrative example**, products B, D and F carry a constructed anomaly label. The two rules below use the same six products. The first ranks the change between two observations for each product. The second adds 30% of the sum of changes among its immediate neighbours. The invented next-period labels are used only to evaluate the queues.
+
+Run [the example](examples/review_queue.py) from the repository root with Python alone. Try a smaller review budget to see whether the difference persists.
+
+```bash
+python examples/review_queue.py
+python examples/review_queue.py --capacity 2
+```
+
+With two inspections both rules find one labelled product. With three inspections, the queues differ.
 
 | Example queue | First three products | Labelled products found | Precision at 3 |
 | --- | --- | ---: | ---: |
