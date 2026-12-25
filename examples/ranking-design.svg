@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" width="760" height="408" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif"><title id="title">Which products should we check first? / SUPPLY CHAIN   /   MODEL INPUTS AND EVALUATION</title>
+<rect x="0" y="0" width="760" height="408" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="408" rx="0" fill="#007972"/>
+<text x="34" y="37" fill="#007972" font-size="17" font-weight="700" text-anchor="start">SUPPLY CHAIN   /   MODEL INPUTS AND EVALUATION</text>
+<text x="34" y="78" fill="#102f47" font-size="30" font-weight="700" text-anchor="start">Which products should we check first?</text>
+<rect x="34" y="103" width="222" height="159" rx="5" fill="#f4f8fa"/>
+<text x="145" y="135" fill="#102f47" font-size="22" font-weight="700" text-anchor="middle">Temporal</text>
+<text x="145" y="242" fill="#465f75" font-size="19" font-weight="400" text-anchor="middle">Own history</text>
+<polyline fill="none" stroke="#007972" stroke-linejoin="round" stroke-width="4" points="61.00,203.00 85.00,183.00 109.00,191.00 133.00,169.00 157.00,177.00 181.00,198.00 205.00,188.00 229.00,157.00"/>
+<rect x="268" y="103" width="222" height="159" rx="5" fill="#f4f8fa"/>
+<text x="379" y="135" fill="#102f47" font-size="22" font-weight="700" text-anchor="middle">Graph</text>
+<text x="379" y="242" fill="#465f75" font-size="19" font-weight="400" text-anchor="middle">Pairwise links</text>
+<path d="M313 185L379 163" stroke="#375ca4" stroke-width="3" fill="none"/>
+<path d="M379 163L377 205" stroke="#375ca4" stroke-width="3" fill="none"/>
+<path d="M379 163L438 181" stroke="#375ca4" stroke-width="3" fill="none"/>
+<path d="M438 181L377 205" stroke="#375ca4" stroke-width="3" fill="none"/>
+<circle cx="313" cy="185" r="8" fill="#007972"/>
+<circle cx="379" cy="163" r="8" fill="#007972"/>
+<circle cx="438" cy="181" r="8" fill="#007972"/>
+<circle cx="377" cy="205" r="8" fill="#007972"/>
+<rect x="502" y="103" width="222" height="159" rx="5" fill="#f4f8fa"/>
+<text x="613" y="135" fill="#102f47" font-size="22" font-weight="700" text-anchor="middle">Hypergraph</text>
+<text x="613" y="242" fill="#465f75" font-size="19" font-weight="400" text-anchor="middle">Group links</text>
+<rect x="521" y="149" width="181" height="70" rx="35" fill="#c9e6e2"/>
+<circle cx="547" cy="185" r="8" fill="#007972"/>
+<circle cx="613" cy="163" r="8" fill="#007972"/>
+<circle cx="672" cy="181" r="8" fill="#007972"/>
+<circle cx="611" cy="205" r="8" fill="#007972"/>
+<text x="34" y="317" fill="#007972" font-size="17" font-weight="700" text-anchor="start">01</text>
+<text x="64" y="317" fill="#102f47" font-size="19" font-weight="700" text-anchor="start">Train</text>
+<text x="172" y="317" fill="#465f75" font-size="28" font-weight="400" text-anchor="start">›</text>
+<text x="201" y="317" fill="#007972" font-size="17" font-weight="700" text-anchor="start">02</text>
+<text x="231" y="317" fill="#102f47" font-size="19" font-weight="700" text-anchor="start">Validate</text>
+<text x="339" y="317" fill="#465f75" font-size="28" font-weight="400" text-anchor="start">›</text>
+<text x="368" y="317" fill="#007972" font-size="17" font-weight="700" text-anchor="start">03</text>
+<text x="398" y="317" fill="#102f47" font-size="19" font-weight="700" text-anchor="start">Freeze</text>
+<text x="506" y="317" fill="#465f75" font-size="28" font-weight="400" text-anchor="start">›</text>
+<text x="535" y="317" fill="#007972" font-size="17" font-weight="700" text-anchor="start">04</text>
+<text x="565" y="317" fill="#102f47" font-size="19" font-weight="700" text-anchor="start">Rank later data</text>
+<text x="34" y="385" fill="#465f75" font-size="17" font-weight="400" text-anchor="start">Constructed labels   /   Exploratory comparison on a previously used period</text>
+</svg>

@@ -8,6 +8,19 @@ Dr Zohreh Kaheh designed and supervised the project, taught the methods and cont
 
 [Run the workflow](#environment-and-inputs) · [Verification](VERIFICATION.md) · [Software DOI](https://doi.org/10.5281/zenodo.23312621) · [Reuse terms](LICENSE_STATUS.md)
 
+## Review queue example
+
+![Temporal, graph and hypergraph inputs with a shared evaluation sequence](examples/ranking-design.svg)
+
+Imagine that a team can inspect three products. In this **illustrative example**, products B, D and F carry a constructed anomaly label. The queues below are hand-worked examples to explain precision at a fixed review capacity.
+
+| Example queue | First three products | Labelled products found | Precision at 3 |
+| --- | --- | ---: | ---: |
+| History only | A, B, C | 1 | 1/3 |
+| With product links | D, A, B | 2 | 2/3 |
+
+Two matches in three checks would give the second queue higher precision in this toy example. A valid comparison of trained methods needs the same review budget, labels and dates. The table contains no measured model performance. To assess generalisation, reserve a new period before selecting checkpoints.
+
 ## Environment and inputs
 
 Python 3.12 and the CPU build of PyTorch were used for verification. Install dependencies in an isolated environment. To select the CPU build explicitly:
